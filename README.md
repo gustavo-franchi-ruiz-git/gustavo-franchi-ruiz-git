@@ -4,7 +4,7 @@
 
 **Full Stack Developer** · business systems, integrations and process automation
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-gustavofranchiruiz.com.br-1A2D5A?style=for-the-badge)](https://www.gustavofranchiruiz.com.br/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gustavofranchiruiz.com.br-1A2D5A?style=for-the-badge&labelColor=0F1B38)](https://www.gustavofranchiruiz.com.br/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Franchi_Ruiz-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gustavo-franchi-ruiz-20b3b31b9/)
 [![Email](https://img.shields.io/badge/Email-contato@gustavofranchiruiz.com.br-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato@gustavofranchiruiz.com.br)
 
@@ -83,7 +83,7 @@ My professional portfolio, with my experience, tech stack and projects. Built wi
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebird](https://img.shields.io/badge/Firebird-F40F02?style=for-the-badge)
+![Firebird](https://img.shields.io/badge/Firebird-F40F02?style=for-the-badge&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 **Tools and platforms**<br>
